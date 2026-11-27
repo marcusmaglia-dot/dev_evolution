@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "last_successful_scan_utc": "2026-11-27T18:52:00Z",
+  "scan_type": "baseline",
+  "scan_window": {
+    "from_utc": "2025-10-07T00:00:00Z",
+    "to_utc": "2026-11-27T18:52:00Z"
+  },
+  "repositories": [
+    {
+      "name": "dev_evolution",
+      "url": "https://github.com/marcusmaglia-dot/dev_evolution",
+      "default_branch": "main",
+      "last_seen_commit_sha": "08b2d082c0c29b552a73866e63d28666920ff509",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "vaga_viverde_IA_floripa",
+      "url": "https://github.com/marcusmaglia-dot/vaga_viverde_IA_floripa",
+      "default_branch": "",
+      "last_seen_commit_sha": "",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "PsicoSaaS",
+      "url": "https://github.com/marcusmaglia-dot/PsicoSaaS",
+      "default_branch": "main",
+      "last_seen_commit_sha": "0ddb2d7268169906a736b8424e7e4a25cf879675",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "fonts",
+      "url": "https://github.com/marcusmaglia-dot/fonts",
+      "default_branch": "main",
+      "last_seen_commit_sha": "51c7c18a45f3055f87fef8152d399e52bfe7a853",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "ESP32-CONTROLLER_Francis_Refrigerator_Switcher",
+      "url": "https://github.com/marcusmaglia-dot/ESP32-CONTROLLER_Francis_Refrigerator_Switcher",
+      "default_branch": "main",
+      "last_seen_commit_sha": "8fe91567a5976eeb7547fdf0f25036165495f3de",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "Integra-o-e-projeto-UC1-UC2---Dimensionamento-LLM",
+      "url": "https://github.com/marcusmaglia-dot/Integra-o-e-projeto-UC1-UC2---Dimensionamento-LLM",
+      "default_branch": "main",
+      "last_seen_commit_sha": "fec6b45ac7367efebb226259072844c7ae443073",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "rea",
+      "url": "https://github.com/marcusmaglia-dot/rea",
+      "default_branch": "main",
+      "last_seen_commit_sha": "794907fa3da5e231adde1e2811841fe099bd6a61",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "-AI-Edge-Estimator",
+      "url": "https://github.com/marcusmaglia-dot/-AI-Edge-Estimator",
+      "default_branch": "main",
+      "last_seen_commit_sha": "2910dbb0c39b0ac4d14a6ae046d9b9fed953e67b",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "SuperMappa",
+      "url": "https://github.com/marcusmaglia-dot/SuperMappa",
+      "default_branch": "main",
+      "last_seen_commit_sha": "cb9f69b5646426c04ab4bf1dafbc7c7f18915d22",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "BaMaglia_Site",
+      "url": "https://github.com/marcusmaglia-dot/BaMaglia_Site",
+      "default_branch": "main",
+      "last_seen_commit_sha": "aec1843dcc5b275236d19675f9d86f68e1dc0f3b",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "Site-Barbara-Maglia",
+      "url": "https://github.com/marcusmaglia-dot/Site-Barbara-Maglia",
+      "default_branch": "main",
+      "last_seen_commit_sha": "6db86bee1decf63bc3323dcfd1335ae98c73738d",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "App_Apuracao",
+      "url": "https://github.com/marcusmaglia-dot/App_Apuracao",
+      "default_branch": "main",
+      "last_seen_commit_sha": "dd1f841c37752fc5b6b296fadc3614e388ac4c06",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "VoiceStudio",
+      "url": "https://github.com/marcusmaglia-dot/VoiceStudio",
+      "default_branch": "main",
+      "last_seen_commit_sha": "adcb5d6d5d486d46acc8976176e6ce48229652d1",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "portfolio-studioia360",
+      "url": "https://github.com/marcusmaglia-dot/portfolio-studioia360",
+      "default_branch": "main",
+      "last_seen_commit_sha": "4dcbdb6170c359087967125b1d3128cb1f2b39eb",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "SINTROPEIRO",
+      "url": "https://github.com/marcusmaglia-dot/SINTROPEIRO",
+      "default_branch": "main",
+      "last_seen_commit_sha": "d6f5bb6e6887fb17f6c83d08751a87615b3571bb",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "Importacao_dados_Sintropeiro",
+      "url": "https://github.com/marcusmaglia-dot/Importacao_dados_Sintropeiro",
+      "default_branch": "main",
+      "last_seen_commit_sha": "61065ca57ab99c073902acaef96d5d91ae1c3097",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "psicosaas-core",
+      "url": "https://github.com/marcusmaglia-dot/psicosaas-core",
+      "default_branch": "main",
+      "last_seen_commit_sha": "9b1f244c48256cf95079684f645feb2789f19212",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "PAXTU_IA",
+      "url": "https://github.com/marcusmaglia-dot/PAXTU_IA",
+      "default_branch": "main",
+      "last_seen_commit_sha": "198b514b187ad185fb3b890db04c97ab526c1da7",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "SITE_Camera_Marcenaria",
+      "url": "https://github.com/marcusmaglia-dot/SITE_Camera_Marcenaria",
+      "default_branch": "main",
+      "last_seen_commit_sha": "6bd14eb154f16ff34196ef5116b942b354a75677",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "Detector-Facial-NatalieNike",
+      "url": "https://github.com/marcusmaglia-dot/Detector-Facial-NatalieNike",
+      "default_branch": "master",
+      "last_seen_commit_sha": "156436de3ebd7c7b7067bb954721f483c985b24e",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "erp-360-finance",
+      "url": "https://github.com/marcusmaglia-dot/erp-360-finance",
+      "default_branch": "main",
+      "last_seen_commit_sha": "d539c2a9fb58df9b40de16c037c4953a31098fc3",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "marcusmaglia-dot",
+      "url": "https://github.com/marcusmaglia-dot/marcusmaglia-dot",
+      "default_branch": "main",
+      "last_seen_commit_sha": "6ea34855d5d238934bc6b98d4586e54017718853",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "Lembrei.Art",
+      "url": "https://github.com/marcusmaglia-dot/Lembrei.Art",
+      "default_branch": "main",
+      "last_seen_commit_sha": "d9f3b160f2b5b0b1e47c26a030535243abb600ad",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "My_First_Repo_IA",
+      "url": "https://github.com/marcusmaglia-dot/My_First_Repo_IA",
+      "default_branch": "main",
+      "last_seen_commit_sha": "6d0d622122cbb7cc36a60bc7101db7631e6f50d7",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    },
+    {
+      "name": "n8n-docs",
+      "url": "https://github.com/marcusmaglia-dot/n8n-docs",
+      "default_branch": "main",
+      "last_seen_commit_sha": "b17583bc868b5afd944761cea0ceddfabf239660",
+      "observed_issue_ids": [],
+      "observed_pr_ids": [],
+      "observed_release_ids": [],
+      "observed_deployment_ids": []
+    }
+  ],
+  "processed_item_ids": [
+    "fonts-51c7c18",
+    "PsicoSaaS-0ddb2d7",
+    "ESP32-CONTROLLER_Francis_Refrigerator_Switcher-8fe9156",
+    "SuperMappa-cb9f69b",
+    "-AI-Edge-Estimator-2910dbb"
+  ],
+  "pending_item_ids": [],
+  "limitations": [
+    "vaga_viverde_IA_floripa possui default_branch vazio (repositório sem commits ou vazio).",
+    "PsicoSaaS apresenta 3 execuções recentes de CI Pipeline com status failure."
+  ]
+}
